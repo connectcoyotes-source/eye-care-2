@@ -1,0 +1,1998 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Opticeye</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="index.css">
+</head>
+</html>
+<body> 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ body{
+     font-family: 'Montserrat', sans-serif;
+  }
+  h1, h2 {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background:  #044d96;
+}
+
+.logo img {
+     width: 100px;
+    border-radius: 100px;
+}
+
+.nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: #00c9d4;
+}
+
+
+.header .btn{
+  background-color:#1b1b5e ;
+  border-radius: 6px;
+}
+
+.header .btn:hover{
+  background-color:  #00c9d4;
+}
+/*HERO*/
+.hero {
+  position: relative;
+  height: 90vh;
+  background: url("https://media.istockphoto.com/id/1189207226/photo/female-patient-checking-vision-in-ophthalmological-clinic.jpg?s=612x612&w=0&k=20&c=jgoUMyIj09OnX6lc5FY3KDcheFDZ9zll6uZTHafmmgk=") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content:left;
+}
+
+/* Overlay.*/
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.85);
+} 
+
+/* Content */
+.hero-content {
+  position: relative;
+  text-align: left;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #00bcd4;
+  letter-spacing: 2px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.hero-content h1{
+  text-align: justify;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  color: #2c2c54;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+.hero-content h4{
+  color: #2c2c54;
+ margin-bottom: 30px;
+}
+ /*Button*/ 
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #00bcd4;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0097a7;
+}
+
+/*about*/
+.about {
+    padding: 80px 8%;
+    background: #ffffff;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+/* IMAGE */
+.about-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 4px;
+    gap: 150px;
+}
+
+/* CONTENT */
+.about-content {
+    max-width: 750px;
+}
+
+.section-tag {
+    color: #00c9d4;
+    font-weight: 600;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.about-content h2 {
+    font-size: 42px;
+    color: #1b1b5e;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* LIST */
+.about-list {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.about-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    color: #1b1b5e;
+}
+
+.about-list i {
+    background: #00c9d4;
+    color: #fff;
+    padding: 6px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+.about-section {
+    padding: 60px 20px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: flex-end; /* Poore content ko right side shift karne ke liye */
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; /* Ensures content stays right inside the container */
+}
+
+.content-wrapper {
+    max-width: 600px; /* Width controls how much space the text takes on the right */
+    text-align: left;
+}
+
+.sub-heading {
+    color: #11cbd7;
+    font-weight: bold;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.main-heading {
+    color: #1a237e;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.features-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.features-list li {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    color: #333;
+}
+
+.check-icon {
+    background-color: #11cbd7;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.info-footer {
+    display: flex;
+    gap: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-icon {
+    font-size: 30px;
+    color: #11cbd7;
+}
+
+.info-item strong {
+    color: #1a237e;
+    display: block;
+}
+
+.info-item p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* FEATURES */
+.about-features {
+    display: flex;
+    gap: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.feature i {
+    font-size: 40px;
+    color: #00c9d4;
+}
+
+.feature h4 {
+    color: #1b1b5e;
+    line-height: 1.3;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+    }
+}
+.services-section {
+  text-align: center;
+  background:  #044d96;
+  color: #fff;
+  padding: 80px 10%;
+}
+
+.section-tag {
+  
+  color: #00e5ff;
+  letter-spacing: 2px;
+}
+
+
+.services-wrapper {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.services-image img {
+  width: 320px;
+border-radius: 8px;
+}
+
+.services-accordion {
+  flex: 1;
+}
+
+.accordion-item {
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding: 25px 0;
+}
+
+.accordion-header {
+  display: flex;
+  text-align: left;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.accordion-header h3 {
+  flex: 1;
+  text-align: left;
+  margin-left: 20px;
+}
+
+
+.number {
+  font-size: 20px;
+  opacity: 0.7;
+}
+
+.icon {
+  font-size: 28px;
+}
+
+.accordion-content {
+  max-height: 0;
+  transition: 0.4s ease;
+  opacity: 0.8;
+  margin-left: 55px;
+  text-align: left;
+}
+
+.accordion-item.active .accordion-content {
+  max-height: 100px;
+  margin-top: 15px;
+}
+
+.process-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.process-tag {
+  color: #00b4d8;
+  letter-spacing: 3px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.process-title {
+  font-size: 42px;
+  color: #1f2559;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+
+/* Top grid */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+  margin-bottom: 60px;
+}
+
+.process-item {
+  text-align: left;
+  padding-left: 25px;
+  border-left: 1px solid #e6e6e6;
+}
+
+.process-item h3 {
+  color: #1f2559;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.process-item p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Centered bottom item */
+.process-center {
+  max-width: 420px;
+  margin: 0 auto 60px auto;
+}
+
+.process-center h3 {
+  color: #1f2559;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.process-center p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.process-footer {
+  font-size: 16px;
+  color: #666;
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-item {
+    border-left: none;
+    padding-left: 0;
+    text-align: center;
+  }
+}
+
+.stats-section {
+  background:  #044d96;
+  padding: 70px 10%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  color: #fff;
+}
+
+.stat-box {
+  padding: 0 40px;
+  border-right: 1px solid rgba(255,255,255,0.3);
+}
+
+.stat-box:last-child {
+  border-right: none;
+}
+
+.stat-box h2 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.stat-box h4 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.stat-box p {
+  font-size: 14px;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+/*member*/
+  body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Montserrat', Roboto, 'Montserrat', Arial, sans-serif;
+            background-color: #f5f5f5;
+                   }
+
+        .specialist-section {
+          padding: 80px 8%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #f0f0f0;
+            position: relative;
+            border-radius: 8px;
+        }
+
+        .container {
+            display: flex;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .content {
+            padding-right: 2rem;
+        }
+
+        .subtitle {
+            color: #00bcd4;
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            color: #1e3a5f;
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .intro-text {
+            color: #5a5a5a;
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        .specializations {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .specializations li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            color: #333;
+            font-size: 1.05rem;
+        }
+
+        .check-icon {
+            width: 28px;
+            height: 28px;
+            background-color: #00bcd4;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .check-icon::after {
+            content: '✓';
+            color: white;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+        .description {
+            color: #333;
+            font-size: 1rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        .read-more-btn {
+            display: inline-block;
+            background-color: #00bcd4;
+            color: white;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+            letter-spacing: 0.5px;
+        }
+
+        .read-more-btn:hover {
+            background-color: #00a5bb;
+            transform: translateY(-2px);
+        }
+
+        .image-container {
+            position: relative;
+        }
+
+        .doctor-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .content {
+                padding-right: 0;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .specialist-section {
+                padding: 3rem 2rem;
+            }
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem;
+            }
+
+            .specialist-section {
+                padding: 2rem 1.5rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            .intro-text,
+            .specializations li,
+            .description {
+                font-size: 0.95rem;
+            }
+        }
+        
+        /*tret*/
+.service-section {
+  background:  #044d96;
+  padding: 100px 8%;
+  color: #fff;
+ 
+}
+
+
+.section-tag {
+  color: #00cfe8;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.service-header {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  margin-bottom: 70px;
+}
+
+.service-header h2 {
+  font-size: 44px;
+  line-height: 1.2;
+}
+
+.service-header p {
+  text-align:center;
+  margin-top: 50px;
+  line-height: 1.2;
+  color: #cfd2ff;
+}
+
+.service-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+   margin-bottom: 30px;
+}
+
+.service-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.card-overlay {
+  position: absolute;
+  bottom:0;
+  left: 0;
+  background: #fff;
+  width: 85%;
+  padding: 25px;
+  color: #1f245c;
+}
+
+.card-overlay span {
+  font-size: 13px;
+  color: #00cfe8;
+  font-weight: 600;
+}
+
+.card-overlay h3 {
+  margin: 8px 0 0;
+  font-size: 22px;
+}
+
+.plus {
+  position: absolute;
+  right: -22px;
+  bottom: 30px;
+  background: #00cfe8;
+  color: #fff;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+  cursor: pointer;
+}
+.service-card:hover img {
+  transform: scale(1.05);
+  transition: 0.4s;
+}
+
+.service-card img {
+  transition: 0.4s;
+}
+@media (max-width: 992px) {
+  .service-header {
+    grid-template-columns: 1fr;
+  }
+
+  .service-cards {
+    grid-template-columns: 1fr;
+  }
+}
+.Service-footer {
+  text-align: center;
+  font-size: 16px;
+ color: #cfd2ff;
+  margin-top: 10px;
+}
+
+.faq-section {
+  padding: 100px 8%;
+  background: #fff;
+}
+
+.section-tag {
+  color: #00cfe8;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.faq-container {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 60px;
+}
+
+.faq-left h2 {
+  font-size: 40px;
+  margin: 15px 0 40px;
+  color: #1f245c;
+}
+
+/* FAQ Accordion */
+.faq-item {
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 18px;
+  color: #1f245c;
+  cursor: pointer;
+}
+
+.toggle {
+  background: #00cfe8;
+  border: none;
+  color: #fff;
+  width: 35px;
+  height: 35px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.faq-answer {
+  margin-top: 15px;
+  font-size: 15px;
+  color: #6c6c6c;
+  line-height: 1.8;
+  display: none;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+/* RIGHT SIDE */
+.faq-right iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+  margin-bottom: 30px;
+}
+
+.info-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.info-box {
+  background: #f4f4f7;
+  padding: 25px;
+  text-align: center;
+}
+
+.info-box h4 {
+  color: #1f245c;
+  margin-bottom: 10px;
+}
+
+.info-box p {
+  font-size: 14px;
+  color: #6c6c6c;
+}
+@media (max-width: 992px) {
+  .faq-container {
+    grid-template-columns: 1fr;
+  }
+
+  .info-cards {
+    grid-template-columns: 1fr;
+  }
+}
+.google-reviews-section {
+    background-color: #004aad;
+    padding: 60px 20px;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+.main-title { text-align: center; font-size: 36px; margin-bottom: 40px; }
+.main-title span { font-weight: 300; }
+
+.review-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.institute-sidebar { flex: 0 0 250px; text-align: left; }
+.logo-wrapper { background: white; padding: 10px; display: inline-block; border-radius: 5px; }
+.stars { color: #ffcc00; font-size: 20px; }
+.write-btn {
+    background: transparent; border: 1px solid white; color: white;
+    padding: 8px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px;
+}
+
+/* Slider Controls */
+.slider-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.reviews-viewport {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 20px 5px;
+}
+.reviews-viewport::-webkit-scrollbar { display: none; } /* Hide scrollbar */
+
+.review-card {
+    background: #f8f9fa;
+    color: #333;
+    padding: 20px;
+    border-radius: 12px;
+    min-width: 300px; /* Fixed width for slider effect */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card-header { display: flex; align-items: center; position: relative; margin-bottom: 10px; }
+.avatar { width: 40px; border-radius: 50%; margin-right: 10px; }
+.g-icon { position: absolute; right: 0; color: #4285F4; font-weight: bold; }
+.stars-gold { color: #ffcc00; margin-bottom: 8px; }
+
+.nav-btn {
+    background: white; border: none; width: 40px; height: 40px;
+    border-radius: 50%; cursor: pointer; z-index: 10;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    position: absolute;
+}
+.prev { left: 0; }
+.next { right: 0; }
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+    .review-container { flex-direction: column; }
+    .institute-sidebar { text-align: center; flex: 1; }
+    .nav-btn { display: none; } /* Hide arrows on small screens, use touch scroll */
+}
+
+
+.consultation-section {
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: #f1f7f9; /* Light side background */
+}
+
+.consultation-wrapper {
+    display: flex;
+    width: 100%;
+    max-width: 1400px;
+    min-height: 600px;
+}
+
+/* Information Side (Dark Blue) */
+.info-panel {
+    background-color: #001a57; /* Navy Blue */
+    color: #ffffff;
+    flex: 1;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.circle-icon {
+    background-color: #1a66ff; /* Lighter blue for icons */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+}
+
+.contact-item a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.footer-note {
+    font-size: 0.85rem;
+    opacity: 0.8;
+    line-height: 1.5;
+}
+
+/* Form Side */
+.form-panel {
+    flex: 1;
+    padding: 60px;
+}
+
+.form-title {
+    color: #001a57;
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.field-group {
+    margin-bottom: 20px;
+}
+
+.field-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.field-group .required {
+    color: #c5161d;
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.field-group input, 
+.field-group textarea {
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 25px; /* Rounded pill style */
+    font-size: 1rem;
+    outline: none;
+}
+
+.field-group textarea {
+    border-radius: 15px;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #001a57;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #1a66ff;
+}
+
+/* Responsive for Tablets/Phones */
+@media (max-width: 991px) {
+    .consultation-wrapper {
+        flex-direction: column;
+    }
+    .info-panel, .form-panel {
+        padding: 40px 20px;
+    }
+}
+
+
+
+/* Container Layout */
+.consultation-section {
+    display: flex;
+    min-height: 600px;
+    font-family: sans-serif;
+}
+
+/* Left Sidebar - Using your specific blue */
+.sidebar {
+    flex: 1;
+    background-color: #0051ba; /* The specific blue from your second image */
+    color: white;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.contact-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.icon-bg {
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.footer-note {
+    margin-top: auto;
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+/* Right Form Side */
+.form-area {
+    flex: 1;
+    padding: 50px;
+    background-color: #f8fbff;
+}
+
+.form-area h2 {
+    color:#145DA0;
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+}
+
+.req {
+    color: #e63946;
+    font-size: 0.75rem;
+    font-weight: normal;
+}
+
+.input-group input, 
+.input-group textarea {
+    width: 100%;
+    padding: 14px 20px;
+    border: 1px solid #d1d9e0;
+    border-radius: 30px; /* Rounded pill shape */
+    font-size: 1rem;
+}
+
+.input-group textarea {
+    height: 100px;
+    border-radius: 15px;
+    resize: none;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background-color:#145DA0;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Responsive for mobile */
+@media (max-width: 800px) {
+    .consultation-section { flex-direction: column; }
+}
+/* Container Layout */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* The "Box" or "Crate" Style */
+.box-card {
+  background: #ffffff;
+  border: 1px solid #e1e8ed;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Soft shadow */
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Hover Effect to make boxes feel interactive */
+.box-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+  border-color: #007bff; /* Accent color */
+}
+
+/* Small square/circle inside the box for icons or numbers */
+.icon-box {
+  width: 50px;
+  height: 50px;
+  background-color: #f0f7ff;
+  color: #007bff;
+  font-weight: bold;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+/* Styling for titles and text inside boxes */
+.box-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.box-card p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Centering the 5th box */
+.process-footer-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.process-center.box-card {
+  max-width: 400px; /* Makes the bottom box look balanced */
+}
+
+/* Footer text */
+.process-footer-text {
+  text-align: center;
+  margin-top: 40px;
+  font-style: italic;
+  color: #888;
+}
+/* Ensure the grid gap is appropriate for image cards */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 20px;
+}
+
+/* Base Card Style */
+.box-card {
+  background: #ffffff;
+  border: 1px solid #e1e8ed;
+  border-radius: 12px;
+  overflow: hidden; /* CRITICAL: Keeps image corner rounded */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Ensures all cards in a row are the same height */
+}
+
+/* Hover Effect */
+.box-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Image Wrapper */
+.card-image-wrapper {
+  width: 100%;
+  height: 200px; /* Set a fixed height for consistency */
+  overflow: hidden;
+}
+
+/* The Image Itself */
+.card-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* IMPORTANT: Fills the wrapper without stretching */
+  transition: transform 0.3s ease;
+}
+
+/* Subtle zoom effect on hover */
+.box-card:hover .card-image-wrapper img {
+  transform: scale(1.05);
+}
+
+/* Padding for the text section of the card */
+.card-content {
+  padding: 20px;
+  text-align: center;
+  flex-grow: 1; /* Pushes content to fill height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Text Styling */
+.card-content h3 {
+  font-size: 1.25rem;
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card-content p {
+  font-size: 0.95rem;
+  color: #666;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Centering the 5th box */
+.process-footer-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.process-center.box-card {
+  max-width: 400px; /* Balances the width of the final step */
+}
+  
+</style>
+<!-- HEADER -->
+<header class="header">
+    <div class="logo">
+        <img src="blob:https://web.whatsapp.com/5f834d93-04ab-4453-9d2c-de9c91df7b54" alt="Opticeye">
+    </div>
+
+    <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">Pages</a>
+        <a href="#">Treatment</a>
+        <a href="#">Research</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact Us</a>
+    </nav>
+<div>
+  <a href="#" class="btn">BOOK APPOINTMENT</a>
+</div>
+    
+</header>
+
+<!-- HERO SECTION-->
+<section class="hero">
+    <div class="hero-content">
+    <span class="subtitle">GREAT EXPERIENCE IN OPTICEYE</span>
+
+    <h1>Clear Vision.<br>
+       Caring Hands.<br> Trusted Eye Care.</h1>
+    <h4>Specialist in No-Stitch Cataract Surgery, Phacoemulsification, Microsurgery & Squint Care
+</h4    >
+
+    <a href="#" class="btn">+ READ MORE</a>
+  </div>
+</section>
+
+
+
+<!--Aboutus-->
+<section class="about">
+    <div class="about-container">
+
+        <!-- LEFT IMAGE -->
+        <div class="about-image">
+            <img src="" alt="">
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="about-content">
+            <span class="section-tag">OUR ABOUT</span>
+
+            <h2>
+                Kshitij Eye Care Clinic
+
+            </h2>
+
+            <p>
+                At Kshitij Eye Care Clinic, we are dedicated to providing comprehensive, compassionate,and advanced eye care services to patients of all ages.
+                Led by Dr. Jayshree Suradkar,our clinic combines modern technology, clinical expertise, and personalized care to ensure the best possible outcomes for every patient.
+We believe that clear vision is essential for a better quality of life, and our mission is to help you see the world with confidence and comfort.
+With a strong focus on safety, hygiene, and patient satisfaction, Kshitij Eye Care Clinic has become a trusted name in eye healthcare.
+
+            </p>
+
+            <ul class="about-list">
+                <li>
+                    <i class="fa-solid fa-check"></i>
+                    Here's what they have to say about us
+                </li>
+                <li>
+                    <i class="fa-solid fa-check"></i>
+                    Quickly aggregate B2B users.
+                </li>
+                <li>
+                    <i class="fa-solid fa-check"></i>
+                    Appropriately empower dynamic leadership
+                </li>
+            </ul>
+
+            <div class="about-features">
+                <div class="feature">
+                    <i class="fa-solid fa-eye"></i>
+                    <h4>Appropriately<br>Empowerer</h4>
+                </div>
+
+                <div class="feature">
+                    <i class="fa-solid fa-glasses"></i>
+                    <h4>Dynamically<br>Appropriately</h4>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<style>
+/* SERVICES */
+.services {
+  background: #165492;
+  padding: 70px 8%;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.service-card {
+  position: relative;
+}
+
+/* Heading white */
+.service-card h3 {
+  font-size: 20px;
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Light number like screenshot */
+.service-card .number {
+  position: absolute;
+  top: -10px;
+  right: 0;
+  font-size: 70px;
+  color: rgba(255, 255, 255, 0.15);
+  font-weight: 700;
+}
+
+/* Image */
+.service-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Link white */
+.service-card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Hover */
+.service-card a:hover {
+  color: #cfe3ff;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+.services-title {
+  text-align: center;
+  font-size: 38px;
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+}
+</style>
+<!-- SERVICES SECTION -->
+<section class="services">
+
+  <h2 class="services-title">Our Services</h2>
+
+  <div class="container">
+    <!-- Row 1 -->
+    <div class="service-card">
+      <h3> Cataract Surgery</h3>
+      <span class="number"></span>
+      <img src="https://chdcityhospital.com/wp-content/uploads/2022/07/cataract-surgery.jpg" alt="">
+      <a href="#">Get Service →</a>
+    </div>
+
+    <div class="service-card">
+      <h3>LASIK Surgery</h3>
+      <span class="number"></span>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4PWFOzLky7UMnHp_I--SxnUS7x9ZQCZd98A&s" alt="">
+      <a href="#">Get Service →</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Diabetic Retinopathy</h3>
+      <span class="number"></span>
+      <img src="https://tandoneyehospital.com/wp-content/uploads/2025/02/image.png" alt="">
+      <a href="#">Get Service →</a>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="service-card">
+      <h3>Glaucoma Surgery</h3>
+      <span class="number"></span>
+      <img src="https://images.jdmagicbox.com/v2/comp/mumbai/95/022p5540495/catalogue/kshitij-complete-eye-care-clinic-kandivali-west-mumbai-eye-clinics-1xgr3qrpj3-250.jpg" alt="">
+      <a href="#">Get Service →</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Cornea Surgery</h3>
+      <span class="number"></span>
+      <img src="https://st2.depositphotos.com/1965665/8500/i/450/depositphotos_85002676-stock-photo-vision-correction.jpg" alt="">
+      <a href="#">Get Service →</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Pediatric Ophthalmology</h3>
+      <span class="number"></span>
+      <img src="https://www.theretinacentre.com/wp-content/uploads/2019/11/eye-care-about-us-img.jpg" alt="">
+      <a href="#">Get Service →</a>
+    </div>
+
+  </div>
+</section>
+<!--<div class="accordion-item">
+        <div class="accordion-header">
+          <span class="number">03</span>
+          <h3>Squint (Strabismus) Treatment</h3>
+        </div>
+        </div>-->
+      
+
+    </div>
+  </div>
+</section>
+
+
+<!--Process-->
+
+<section class="process-section">
+  <p class="process-tag">OUR PROCESS</p>
+  <h2 class="process-title">Simple, Safe, and Transparent</h2>
+
+  <div class="process-grid">
+    
+    <div class="process-item box-card">
+      <div class="card-image-wrapper">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDxYc2tD79W_sjYYWggKJX1vJbHhkiqfsFdA&s" alt="Doctor consulting with patient">
+      </div>
+      <div class="card-content">
+        <h3>Appointment and Consultation</h3>
+        <p>Book your visit and meet our specialist for detailed evaluation.</p>
+      </div>
+    </div>
+
+    <div class="process-item box-card">
+      <div class="card-image-wrapper">
+        <img src="https://s3.amazonaws.com/static.organiclead.com/Site-f2211f7d-9c24-4a4a-93ec-42c4f6ed8566/blog/pexels_antoni_shkraba_6749708_1.jpg" alt="Eye examination equipment">
+      </div>
+      <div class="card-content">
+        <h3>Complete Eye Examination</h3>
+        <p>We conduct thorough tests to diagnose your condition accurately.</p>
+      </div>
+    </div>
+
+    <div class="process-item box-card">
+      <div class="card-image-wrapper">
+        <img src="https://www.novartis.com/jp-ja/sites/novartis_jp/files/styles/image_mega_menu/public/2026-03/Scientist%20examining%20samples%20with%20a%20microscope%20in%20a%20laboratory.jpeg.webp?itok=SUGffksa" alt="Doctor explaining a scan">
+      </div>
+      <div class="card-content">
+        <h3>Personalized Treatment Plan</h3>
+        <p>Each patient receives a customized treatment approach.</p>
+      </div>
+    </div>
+
+    <div class="process-item box-card">
+      <div class="card-image-wrapper">
+        <img src="https://cdn.pagethink.com/cdn-cgi/image/width=1500,height=1002,fit=cover,gravity=0.032x0.4996/content/uploads/insights/6016061_01_N54_medium201.jpg" alt="Modern operating room">
+      </div>
+      <div class="card-content">
+        <h3>Advanced Treatment or Surgery</h3>
+        <p>Using modern equipment and safe surgical techniques.</p>
+      </div>
+    </div>
+    
+  </div>
+
+ 
+
+  <p class="process-footer-text">
+    Your comfort, safety, and clarity of vision are our top priorities at every step.
+  </p>
+</section>
+
+<!---<section class="process-section">
+   <p class="section-tag">OUR PROCESS</p>
+  <h2>Simple, Safe, and Transparent</h2>
+
+  <div class="process-grid">
+
+    <div class="process-card">
+      <img src="icons/expert-doctor.svg" alt="">
+      <h3>Appointment and Consultation</h3>
+      <p>
+        Book your visit and meet our specialist for detailed evaluation.
+      </p>
+     
+    </div>
+
+    <div class="process-card">
+      <img src="icons/great-services.svg" alt="">
+      <h3>Complete Eye Examination</h3>
+      <p>
+        We conduct thorough tests to diagnose your condition accurately.
+      </p>
+     
+    </div>
+
+    <div class="process-card">
+      <img src="icons/certified.svg" alt="">
+      <h3>Personalized Treatment Plan</h3>
+      <p>
+       Each patient receives a customized treatment approach.</p>
+     
+    </div>
+
+    <div class="process-card">
+      <img src="icons/experience.svg" alt="">
+      <h3>Advanced Treatment or Surgery</h3>
+      <p>
+         Using modern equipment and safe surgical techniques
+      </p>
+     </div>
+
+     <div class="process-card">
+      <img src="icons/experience.svg" alt="">
+      <h3>Post-Treatment Care and Follow-up</h3>
+      <p>
+        Regular check-ups to ensure fast recovery and lasting results.
+      </p>
+     </div>
+
+  </div>
+  <p>Your comfort, safety, and clarity of vision are our top priorities at every step.
+</p>-->
+</section>
+
+<!--expert-->
+<section class="stats-section">
+  <div class="stat-box">
+    <h2>13+</h2>
+    <h4>Expert Doctor</h4>
+    <p>
+      Orthopaedics Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      Ut elit tellus, luctus nec ullamcorper.
+    </p>
+  </div>
+
+  <div class="stat-box">
+    <h2>95%</h2>
+    <h4>Happy Patients</h4>
+    <p>
+      Orthopaedics Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      Ut elit tellus, luctus nec ullamcorper.
+    </p>
+  </div>
+
+  <div class="stat-box">
+    <h2>30M</h2>
+    <h4>Save Hearts</h4>
+    <p>
+      Orthopaedics Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      Ut elit tellus, luctus nec ullamcorper.
+    </p>
+  </div>
+</section>
+
+<!--Member-->
+<section class="specialist-section">
+        <div class="container">
+            <!-- Left Content -->
+            <div class="content">
+                <div class="subtitle">Meet Our Eye Care Specialist</div>
+                
+                <h1>Dr. Jayshree Suradkar's MBBS,DO,MS</h1>
+                
+                <p class="intro-text">
+                    Dr. Jayshree Suradkar is a highly skilled and experienced ophthalmologist, specializing in:
+                </p>
+                
+                <ul class="specializations">
+                    <li>
+                        <span class="check-icon"></span>
+                        <span>Phacoemulsification</span>
+                    </li>
+                    <li>
+                        <span class="check-icon"></span>
+                        <span>No-Stitch Cataract Surgery</span>
+                    </li>
+                    <li>
+                        <span class="check-icon"></span>
+                        <span>Microsurgery</span>
+                    </li>
+                    <li>
+                      
+                </ul>
+                
+                <p class="description">
+                   Cataract Surgery (Phacoemulsification) Glaucoma,Lasers,Retina evaluation for Diabetes & blood Pressure ,Eye Related problem for all age group<br> 8828095241<br>9137545241	
+                </p>
+                
+               
+            </div>
+            
+            <!-- Right Image -->
+            <div class="image-container">
+                <img src="dr. jayashree.webp" 
+                     alt="" 
+                     class="doctor-image">
+            </div>
+        </div>
+    </section>
+
+<!--Treatment-->
+<section class="google-reviews-section">
+    <h2 class="main-title">Google <span>Reviews</span></h2>
+    
+    <div class="review-container">
+        <div class="institute-sidebar">
+            <div class="logo-wrapper">
+                <img src="https://via.placeholder.com/80x40/000/fff?text=EYE" alt="Logo">
+            </div>
+            <h3>Doctor Eye Institute</h3>
+            <div class="main-rating">
+                <span class="stars">★★★★★</span>
+                <p>1,810 Google reviews</p>
+            </div>
+            <button class="write-btn">Write a review</button>
+        </div>
+
+        <div class="slider-wrapper">
+          
+            
+            <div class="reviews-viewport" id="slider">
+                <div class="review-card">
+                    <div class="card-header">
+                        <img src="https://i.pravatar.cc/50?u=1" class="avatar">
+                        <div class="user-meta"><h4>Balachandra Naidu</h4><span>3 months ago</span></div>
+                        <span class="g-icon">G</span>
+                    </div>
+                    <div class="stars-gold">★★★★★ <span class="v-badge">✔</span></div>
+                    <p>Thank you to the team at Doctor Eye Institute for the time and attention...</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="review-card">
+                    <div class="card-header">
+                        <img src="https://i.pravatar.cc/50?u=2" class="avatar">
+                        <div class="user-meta"><h4>Bunny Makhni</h4><span>3 months ago</span></div>
+                        <span class="g-icon">G</span>
+                    </div>
+                    <div class="stars-gold">★★★★★ <span class="v-badge">✔</span></div>
+                    <p>Excellent Doctors. The problem with the eyes were well explained clearly.</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+                <div class="review-card">
+                    <div class="card-header">
+                        <img src="https://i.pravatar.cc/50?u=3" class="avatar">
+                        <div class="user-meta"><h4>Azhar Khan</h4><span>1 month ago</span></div>
+                        <span class="g-icon">G</span>
+                    </div>
+                    <div class="stars-gold">★★★★★ <span class="v-badge">✔</span></div>
+                    <p>We appreciate your treatment before and after surgery. Thanks for all.</p>
+                    <a href="#" class="read-more">Read more</a>
+                </div>
+
+               
+
+           
+        </div>
+    </div>
+	
+</section>
+
+
+<!--Fre-->
+<section class="faq-section">
+  <div class="faq-container">
+
+    <!-- LEFT : FAQ -->
+    <div class="faq-left">
+      <p class="section-tag">| FAQ'S</p>
+      <h2>Frequently Asked That<br>Quations</h2>
+
+      <div class="faq-item active">
+        <div class="faq-question">
+          <span>01. What Are Industrial Visuals ?</span>
+          <button class="toggle">▼</button>
+        </div>
+        <div class="faq-answer">
+          There are many variations of passages of Lorem Ipsum available,
+          but the majority have suffered alteration in some form, by injected
+          humour, or randomised words which don’t look even slightly believable.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>02. What Are The Hospital Timings ?</span>
+          <button class="toggle">▼</button>
+        </div>
+        <div class="faq-answer">
+          Hospital timings are generally from 9 AM to 6 PM, Monday to Saturday.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>03. What Is Eye Donations ?</span>
+          <button class="toggle">▼</button>
+        </div>
+        <div class="faq-answer">
+          Eye donation is the process of donating one's eyes after death.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>04. How Is A Cataract Removed ?</span>
+          <button class="toggle">▼</button>
+        </div>
+        <div class="faq-answer">
+          Cataract is removed using a surgical procedure replacing the lens.
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT : MAP + INFO -->
+    <div class="faq-right">
+      <iframe
+       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3766.030812890675!2d72.9656!3d19.2165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b9c0b0d6b7f5%3A0x1234567890abcdef!2sKshitij%20Eye%20Care%20Clinic!5e0!3m2!1sen!2sin!4v1700000000000"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+
+      <div class="info-cards">
+        <div class="info-box">
+          <h4>Lets Call Or Email</h4>
+          <p>info@peacefulthemes.com</p>
+          <p>91375 45241</p>
+        </div>
+
+        <div class="info-box">
+          <h4>We Reached Here</h4>
+          <p>D-46/plot 437, Shree Gajanan Society,
+Sector 4 Charkop, <br>Kandivali West,
+Mumbai - 400067</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<script>
+  document.querySelectorAll(".faq-question").forEach(item => {
+    item.addEventListener("click", () => {
+      const parent = item.parentElement;
+
+      document.querySelectorAll(".faq-item").forEach(faq => {
+        faq.classList.remove("active");
+      });
+
+      parent.classList.toggle("active");
+    });
+  });
+</script>
+<section class="consultation-section">
+    <div class="sidebar">
+        <p class="intro-text"></p>
+        
+        <div class="contact-box">
+            <div class="icon-bg">📞</div>
+            <span>+91 99303 09434</span>
+        </div>
+        
+        <div class="contact-box">
+            <div class="icon-bg">✉️</div>
+            <span>contact@dreyeins.com</span>
+        </div>
+
+        <p class="footer-note">We are committed to deliver top-notch care to our patients, and we value your feedback as it plays a crucial role in enhancing our services.</p>
+    </div>
+
+    <div class="form-area">
+        <h2>Request a Consultation</h2>
+        <form>
+            <div class="input-group">
+                <label>Your Name <span class="req">(Required)</span></label>
+                <input type="text" placeholder="Your Name">
+            </div>
+            
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Email Address">
+            </div>
+
+            <div class="input-group">
+                <label>Your Phone <span class="req">(Required)</span></label>
+                <input type="tel" placeholder="Your Phone">
+            </div>
+
+            <div class="input-group">
+                <label>Message <span class="req">(Required)</span></label>
+                <textarea placeholder="Type Your Message"></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Submit</button>
+        </form>
+    </div>
+</section>
+
+
+
+
+</body>
+</html>
